@@ -1,6 +1,6 @@
 # yp
 
-![yp](assets/banner.jpg)
+![yp](assets/banner.png)
 
 Lightweight C11 universal video & audio downloader with CLI and ncurses TUI.
 Native POSIX core, `yt-dlp` backend, minimal dependencies.
