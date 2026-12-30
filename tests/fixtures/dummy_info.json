@@ -1,0 +1,35 @@
+{
+  "id": "dQw4w9WgXcQ",
+  "title": "Rick Astley - Never Gonna Give You Up",
+  "extractor": "youtube",
+  "extractor_key": "Youtube",
+  "duration": 213,
+  "webpage_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "thumbnail": "https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+  "formats": [
+    {
+      "format_id": "18",
+      "ext": "mp4",
+      "resolution": "640x360",
+      "width": 640,
+      "height": 360,
+      "vcodec": "avc1.42001E",
+      "acodec": "mp4a.40.2",
+      "filesize": 15432000,
+      "fps": 25,
+      "tbr": 580.5
+    },
+    {
+      "format_id": "22",
+      "ext": "mp4",
+      "resolution": "1280x720",
+      "width": 1280,
+      "height": 720,
+      "vcodec": "avc1.64001F",
+      "acodec": "mp4a.40.2",
+      "filesize": 34120000,
+      "fps": 25,
+      "tbr": 1280.0
+    }
+  ]
+}

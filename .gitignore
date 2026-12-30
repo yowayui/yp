@@ -1,0 +1,12 @@
+# Build artifacts
+bin/
+*.o
+
+# Downloaded media and partial downloads
+*.webm
+*.mp4
+*.mkv
+*.m4a
+*.mp3
+*.part
+*.ytdl
